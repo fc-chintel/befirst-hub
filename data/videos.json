@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-11-29T11:32:47.209Z",
+  "updatedAt": "2026-11-29T22:00:58.107Z",
   "items": [
+    {
+      "id": "XiJIOtH0_vE",
+      "title": "BE:FIRST 'Dance on Christmas' OUT NOW 🎄 #BF_DanceonChristmas #BEFIRST",
+      "link": "https://www.youtube.com/shorts/XiJIOtH0_vE",
+      "date": "2026-11-29T15:28:58+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XiJIOtH0_vE/hqdefault.jpg",
+      "isShort": true
+    },
+    {
+      "id": "_Rz0ShPAyhE",
+      "title": "BE:FIRST / Dance on Christmas -Lyric Video-",
+      "link": "https://www.youtube.com/watch?v=_Rz0ShPAyhE",
+      "date": "2026-11-29T15:00:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_Rz0ShPAyhE/hqdefault.jpg",
+      "isShort": false
+    },
     {
       "id": "VUJDBi5PyBA",
       "title": "BE:FIRST 'NOW U KNOW' #SOTA w/ #K #andTEAM #BF_NOWUKNOW #BEFIRST",
@@ -224,22 +240,6 @@
       "date": "2026-10-26T12:36:42+00:00",
       "thumbnail": "https://i.ytimg.com/vi/mj4BYzUv8qE/hqdefault.jpg",
       "isShort": true
-    },
-    {
-      "id": "9cJF5r4ot_A",
-      "title": "BE:FIRST / NOW U KNOW -Teaser-",
-      "link": "https://www.youtube.com/watch?v=9cJF5r4ot_A",
-      "date": "2026-10-26T11:00:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9cJF5r4ot_A/hqdefault.jpg",
-      "isShort": false
-    },
-    {
-      "id": "tv5BWKq4BaQ",
-      "title": "BE:FIRST / Behind The Scenes of Exercise, Diva, #Conbini, for you -Digest-",
-      "link": "https://www.youtube.com/watch?v=tv5BWKq4BaQ",
-      "date": "2026-10-25T10:00:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tv5BWKq4BaQ/hqdefault.jpg",
-      "isShort": false
     }
   ]
 }
