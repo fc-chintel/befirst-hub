@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-11-29T22:00:58.107Z",
+  "updatedAt": "2026-11-30T12:58:18.912Z",
   "items": [
+    {
+      "id": "3VUEX7dyro0",
+      "title": "Dance on Christmas🎄 #BF_DanceonChristmas #BEFIRST",
+      "link": "https://www.youtube.com/shorts/3VUEX7dyro0",
+      "date": "2026-11-30T12:19:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3VUEX7dyro0/hqdefault.jpg",
+      "isShort": true
+    },
+    {
+      "id": "76DPG3fOg90",
+      "title": "BE:FIRST / Dance on Christmas -Teaser-",
+      "link": "https://www.youtube.com/watch?v=76DPG3fOg90",
+      "date": "2026-11-30T12:00:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/76DPG3fOg90/hqdefault.jpg",
+      "isShort": false
+    },
     {
       "id": "XiJIOtH0_vE",
       "title": "BE:FIRST 'Dance on Christmas' OUT NOW 🎄 #BF_DanceonChristmas #BEFIRST",
@@ -223,22 +239,6 @@
       "link": "https://www.youtube.com/shorts/218bJS9tljE",
       "date": "2026-10-28T11:13:29+00:00",
       "thumbnail": "https://i.ytimg.com/vi/218bJS9tljE/hqdefault.jpg",
-      "isShort": true
-    },
-    {
-      "id": "l-VDf0w1j_Q",
-      "title": "2026.11.03 4th Album『BE:4U』#BE_4U #BF_NOWUKNOW #BEFIRST #SOTA",
-      "link": "https://www.youtube.com/shorts/l-VDf0w1j_Q",
-      "date": "2026-10-27T12:57:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/l-VDf0w1j_Q/hqdefault.jpg",
-      "isShort": true
-    },
-    {
-      "id": "mj4BYzUv8qE",
-      "title": "2026.11.03 4th Album『BE:4U』#BE_4U #BF_NOWUKNOW #BEFIRST",
-      "link": "https://www.youtube.com/shorts/mj4BYzUv8qE",
-      "date": "2026-10-26T12:36:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mj4BYzUv8qE/hqdefault.jpg",
       "isShort": true
     }
   ]
