@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-05T11:31:14.838Z",
+  "updatedAt": "2026-12-05T22:09:02.756Z",
   "items": [
+    {
+      "id": "Qkfdl-udUxA",
+      "title": "BE:FIRST / Dance on Christmas -Music Video-",
+      "link": "https://www.youtube.com/watch?v=Qkfdl-udUxA",
+      "date": "2026-12-05T10:59:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Qkfdl-udUxA/hqdefault.jpg",
+      "isShort": false
+    },
     {
       "id": "mJ6j7sxsuyE",
       "title": "Let’s dance with #ILLIT 🎄 #YUNAH #MINJU #BF_DanceonChristmas #BEFIRST",
@@ -231,14 +239,6 @@
       "link": "https://www.youtube.com/shorts/HinYsNIV-uc",
       "date": "2026-10-29T11:13:42+00:00",
       "thumbnail": "https://i.ytimg.com/vi/HinYsNIV-uc/hqdefault.jpg",
-      "isShort": true
-    },
-    {
-      "id": "P-T_TLRmOQc",
-      "title": "Behind The Scenes of Exercise, Diva, #Conbini, for you -Digest- #BE_4U  #BEFIRST",
-      "link": "https://www.youtube.com/shorts/P-T_TLRmOQc",
-      "date": "2026-10-28T11:49:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/P-T_TLRmOQc/hqdefault.jpg",
       "isShort": true
     }
   ]
