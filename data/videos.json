@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-08T21:09:21.312Z",
+  "updatedAt": "2026-12-09T15:57:48.952Z",
   "items": [
+    {
+      "id": "AqZHoimtSNs",
+      "title": "BE:FIRST / Dance on Christmas -Behind The Scenes-",
+      "link": "https://www.youtube.com/watch?v=AqZHoimtSNs",
+      "date": "2026-12-09T11:00:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/AqZHoimtSNs/hqdefault.jpg",
+      "isShort": false
+    },
     {
       "id": "Qkfdl-udUxA",
       "title": "BE:FIRST / Dance on Christmas -Music Video-",
@@ -231,14 +239,6 @@
       "link": "https://www.youtube.com/shorts/hCI9O_Qsa-Y",
       "date": "2026-10-29T12:00:26+00:00",
       "thumbnail": "https://i.ytimg.com/vi/hCI9O_Qsa-Y/hqdefault.jpg",
-      "isShort": true
-    },
-    {
-      "id": "HinYsNIV-uc",
-      "title": "2026.11.03 4th Album『BE:4U』#BE_4U #BF_NOWUKNOW #BEFIRST #MANATO",
-      "link": "https://www.youtube.com/shorts/HinYsNIV-uc",
-      "date": "2026-10-29T11:13:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HinYsNIV-uc/hqdefault.jpg",
       "isShort": true
     }
   ]
