@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-10T09:12:12.898Z",
+  "updatedAt": "2026-12-12T02:10:25.613Z",
   "items": [
+    {
+      "id": "yoeae5c7y0U",
+      "title": "BE:FIRST / Missing -from 読売テレビ「ベストヒット歌謡祭2026」-",
+      "link": "https://www.youtube.com/watch?v=yoeae5c7y0U",
+      "date": "2026-12-10T11:00:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/yoeae5c7y0U/hqdefault.jpg",
+      "isShort": false
+    },
     {
       "id": "AqZHoimtSNs",
       "title": "BE:FIRST / Dance on Christmas -Behind The Scenes-",
@@ -231,14 +239,6 @@
       "link": "https://www.youtube.com/shorts/bD9xaa3G2_0",
       "date": "2026-10-30T11:04:14+00:00",
       "thumbnail": "https://i.ytimg.com/vi/bD9xaa3G2_0/hqdefault.jpg",
-      "isShort": true
-    },
-    {
-      "id": "hCI9O_Qsa-Y",
-      "title": "Behind The Scenes of Exercise, Diva, #Conbini, for you -Digest- #BE_4U  #BEFIRST",
-      "link": "https://www.youtube.com/shorts/hCI9O_Qsa-Y",
-      "date": "2026-10-29T12:00:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hCI9O_Qsa-Y/hqdefault.jpg",
       "isShort": true
     }
   ]
