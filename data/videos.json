@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-14T00:44:02.771Z",
+  "updatedAt": "2026-12-14T18:35:12.847Z",
   "items": [
+    {
+      "id": "BKXA1s0fmL0",
+      "title": "BE:FIRST / Dance on Christmas -from TBS系「CDTVライブ！ライブ！」-",
+      "link": "https://www.youtube.com/watch?v=BKXA1s0fmL0",
+      "date": "2026-12-14T13:00:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/BKXA1s0fmL0/hqdefault.jpg",
+      "isShort": false
+    },
     {
       "id": "R4OGrIP8QdQ",
       "title": "Let’s dance with #KRUNK 🎄 #BIGBANG #BF_DanceonChristmas #BEFIRST",
@@ -232,14 +240,6 @@
       "date": "2026-10-30T23:46:58+00:00",
       "thumbnail": "https://i.ytimg.com/vi/lzWQ88cw3VE/hqdefault.jpg",
       "isShort": false
-    },
-    {
-      "id": "jqFMYFIOl_w",
-      "title": "Behind The Scenes of Exercise, Diva, #Conbini, for you -Digest- #BE_4U  #BEFIRST",
-      "link": "https://www.youtube.com/shorts/jqFMYFIOl_w",
-      "date": "2026-10-30T11:42:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jqFMYFIOl_w/hqdefault.jpg",
-      "isShort": true
     }
   ]
 }
