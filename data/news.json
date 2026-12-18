@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-18T00:13:01.380Z",
+  "updatedAt": "2026-12-18T09:11:14.150Z",
   "items": [
+    {
+      "title": "BE:FIRST 出演 UVERworld VS シリーズ「UVERworld vs BE:FIRST」公式チケットリセールのご案内",
+      "link": "https://befirst.tokyo/news/261226-uver-resale/",
+      "date": "2026-12-18T05:59:46.000Z",
+      "categories": [
+        "NEWS"
+      ],
+      "image": "https://befirst.tokyo/sitedata/wp-content/uploads/2026/09/messageImage_1790134117300.webp"
+    },
     {
       "title": "2026/12/05(土) NHK総合「Venue101 Presents BE:FIRST まだ見ぬ世界へ」放送決定",
       "link": "https://befirst.tokyo/media/tv/261205-venue101/",
@@ -533,15 +542,6 @@
         "MUSIC"
       ],
       "image": "https://befirst.tokyo/sitedata/wp-content/uploads/2026/06/re_Missing_ストリーミングキャンペーン_X-scaled.webp"
-    },
-    {
-      "title": "「Missing」リリース記念 タワーレコードキャンペーン開催 決定",
-      "link": "https://befirst.tokyo/news/missing-tower/",
-      "date": "2026-06-24T03:59:31.000Z",
-      "categories": [
-        "NEWS"
-      ],
-      "image": "https://befirst.tokyo/sitedata/wp-content/uploads/2026/06/0DDCD28F-A8F4-4E5B-AD50-E86AA43ED468.webp"
     }
   ]
 }
