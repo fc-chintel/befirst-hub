@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-23T01:02:54.554Z",
+  "updatedAt": "2026-12-23T09:36:11.913Z",
   "items": [
+    {
+      "title": "2026/12/31(木) TBS系「CDTVライブ！ライブ！年越しカウントダウンFes. 2026→2027」BE:FIRST 出演",
+      "link": "https://befirst.tokyo/media/tv/261231-cdtv/",
+      "date": "2026-12-23T07:29:30.000Z",
+      "categories": [
+        "TV"
+      ],
+      "image": ""
+    },
     {
       "title": "BE:FIRST 出演 UVERworld VS シリーズ「UVERworld vs BE:FIRST」公式チケットリセールのご案内",
       "link": "https://befirst.tokyo/news/261226-uver-resale/",
@@ -533,15 +542,6 @@
         "MUSIC"
       ],
       "image": "https://befirst.tokyo/sitedata/wp-content/uploads/2026/06/Missing_ダウンロードCP_X-scaled.webp"
-    },
-    {
-      "title": "2026/07/01(水)リリース ’Missing’ ストリーミングキャンペーン",
-      "link": "https://befirst.tokyo/music/missing-streamingcp/",
-      "date": "2026-06-26T03:59:15.000Z",
-      "categories": [
-        "MUSIC"
-      ],
-      "image": "https://befirst.tokyo/sitedata/wp-content/uploads/2026/06/re_Missing_ストリーミングキャンペーン_X-scaled.webp"
     }
   ]
 }
