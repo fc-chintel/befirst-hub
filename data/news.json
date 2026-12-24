@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-24T01:10:28.737Z",
+  "updatedAt": "2026-12-24T09:52:24.915Z",
   "items": [
+    {
+      "title": "「BE:FIRST Moment Box 2027」 予約販売について",
+      "link": "https://befirst.tokyo/goods/befirst-moment-box-2027/",
+      "date": "2026-12-24T02:59:22.000Z",
+      "categories": [
+        "GOODS"
+      ],
+      "image": "https://befirst.tokyo/sitedata/wp-content/uploads/2026/12/BF_MomentBox_LANDSCAPE-scaled.webp"
+    },
     {
       "title": "2026/12/31(木) TBS系「CDTVライブ！ライブ！年越しカウントダウンFes. 2026→2027」BE:FIRST 出演",
       "link": "https://befirst.tokyo/media/tv/261231-cdtv/",
@@ -533,15 +542,6 @@
         "RADIO"
       ],
       "image": "https://befirst.tokyo/sitedata/wp-content/uploads/2026/06/Missing_Radio_更新_アートボード-1-01.webp"
-    },
-    {
-      "title": "2026/07/01(水)リリース ’Missing’ ダウンロードキャンペーン",
-      "link": "https://befirst.tokyo/music/missing-downloadcp/",
-      "date": "2026-06-26T03:59:17.000Z",
-      "categories": [
-        "MUSIC"
-      ],
-      "image": "https://befirst.tokyo/sitedata/wp-content/uploads/2026/06/Missing_ダウンロードCP_X-scaled.webp"
     }
   ]
 }
