@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:04:44.624Z",
+  "updatedAt": "2026-12-25T09:54:57.887Z",
   "items": [
     {
       "title": "「BE:FIRST Moment Box 2027」 予約販売について",
@@ -14,6 +14,15 @@
       "title": "2026/12/31(木) TBS系「CDTVライブ！ライブ！年越しカウントダウンFes. 2026→2027」BE:FIRST 出演",
       "link": "https://befirst.tokyo/media/tv/261231-cdtv/",
       "date": "2026-12-23T07:29:30.000Z",
+      "categories": [
+        "TV"
+      ],
+      "image": ""
+    },
+    {
+      "title": "2026/12/25(金) テレビ朝日「ミュージックステーション SUPER LIVE 2026」BE:FIRST 出演",
+      "link": "https://befirst.tokyo/media/tv/261225-msute/",
+      "date": "2026-12-18T08:59:09.000Z",
       "categories": [
         "TV"
       ],
@@ -533,15 +542,6 @@
         "TV"
       ],
       "image": ""
-    },
-    {
-      "title": "2026/06/29(月)- ’Missing’ ラジオ出演情報",
-      "link": "https://befirst.tokyo/media/radio/0628-missing/",
-      "date": "2026-06-28T03:59:57.000Z",
-      "categories": [
-        "RADIO"
-      ],
-      "image": "https://befirst.tokyo/sitedata/wp-content/uploads/2026/06/Missing_Radio_更新_アートボード-1-01.webp"
     }
   ]
 }
