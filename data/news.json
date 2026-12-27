@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-27T09:50:33.901Z",
+  "updatedAt": "2026-12-27T19:26:51.329Z",
   "items": [
+    {
+      "title": "『BE:FIRST × MIYASHITA PARK』開催決定！",
+      "link": "https://befirst.tokyo/news/befirstxmiyashitapark/",
+      "date": "2026-12-27T11:59:58.000Z",
+      "categories": [
+        "NEWS"
+      ],
+      "image": "https://befirst.tokyo/sitedata/wp-content/uploads/2026/12/BE-FIRST-20260616_0539_1880x1192-1.webp"
+    },
+    {
+      "title": "「BE:FIRST × MIYASHITA PARK」Official Fan Club Booth のご案内",
+      "link": "https://befirst.tokyo/news/befirstxmiyashitapark_fcbooth/",
+      "date": "2026-12-27T11:59:24.000Z",
+      "categories": [
+        "NEWS"
+      ],
+      "image": "https://befirst.tokyo/sitedata/wp-content/uploads/2026/12/FC-POP.webp"
+    },
     {
       "title": "「BE:FIRST Moment Box 2027」 予約販売について",
       "link": "https://befirst.tokyo/goods/befirst-moment-box-2027/",
@@ -522,24 +540,6 @@
       "date": "2026-06-30T01:00:52.000Z",
       "categories": [
         "NEWS"
-      ],
-      "image": ""
-    },
-    {
-      "title": "2026/07/18(土) TBS「音楽の日2026」BE:FIRST 出演",
-      "link": "https://befirst.tokyo/media/tv/260718-ongakunohi/",
-      "date": "2026-06-29T12:00:00.000Z",
-      "categories": [
-        "TV"
-      ],
-      "image": ""
-    },
-    {
-      "title": "2026/07/06(月) TBS系「CDTVライブ！ライブ！」BE:FIRST 出演",
-      "link": "https://befirst.tokyo/media/tv/260706-cdtv/",
-      "date": "2026-06-29T11:55:53.000Z",
-      "categories": [
-        "TV"
       ],
       "image": ""
     }
