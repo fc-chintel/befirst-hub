@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-28T10:53:01.151Z",
+  "updatedAt": "2026-12-29T00:04:45.020Z",
   "items": [
+    {
+      "id": "jCfgO2Tbe40",
+      "title": "Exercise w/ #髙橋海人 #KingandPrince #BF_Exercise #BEFIRST #SOTA",
+      "link": "https://www.youtube.com/shorts/jCfgO2Tbe40",
+      "date": "2026-12-29T00:01:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jCfgO2Tbe40/hqdefault.jpg",
+      "isShort": true
+    },
+    {
+      "id": "vnKs8nE72TI",
+      "title": "音に揺られて皆Exercise 🕺#BF_Exercise #BEFIRST #SOTA",
+      "link": "https://www.youtube.com/shorts/vnKs8nE72TI",
+      "date": "2026-12-29T00:00:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vnKs8nE72TI/hqdefault.jpg",
+      "isShort": true
+    },
     {
       "id": "BKXA1s0fmL0",
       "title": "BE:FIRST / Dance on Christmas -from TBS系「CDTVライブ！ライブ！」-",
@@ -224,22 +240,6 @@
       "date": "2026-10-31T11:35:04+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Jt3Xi74fPQk/hqdefault.jpg",
       "isShort": true
-    },
-    {
-      "id": "KkP-Foh68OQ",
-      "title": "BE:FIRST / 5th Anniversary Special Movie",
-      "link": "https://www.youtube.com/watch?v=KkP-Foh68OQ",
-      "date": "2026-10-31T11:14:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KkP-Foh68OQ/hqdefault.jpg",
-      "isShort": false
-    },
-    {
-      "id": "lzWQ88cw3VE",
-      "title": "BE:FIRST \"NOW U KNOW\" STATION",
-      "link": "https://www.youtube.com/watch?v=lzWQ88cw3VE",
-      "date": "2026-10-30T23:46:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lzWQ88cw3VE/hqdefault.jpg",
-      "isShort": false
     }
   ]
 }
