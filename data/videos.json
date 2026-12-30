@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-29T21:44:28.659Z",
+  "updatedAt": "2026-12-30T10:20:24.803Z",
   "items": [
+    {
+      "id": "FNNTxoT_3U8",
+      "title": "BE:FIRST / Memories of 2026",
+      "link": "https://www.youtube.com/watch?v=FNNTxoT_3U8",
+      "date": "2026-12-30T03:00:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/FNNTxoT_3U8/hqdefault.jpg",
+      "isShort": false
+    },
     {
       "id": "jCfgO2Tbe40",
       "title": "Exercise w/ #髙橋海人 #KingandPrince #BF_Exercise #BEFIRST #SOTA",
@@ -231,14 +239,6 @@
       "link": "https://www.youtube.com/shorts/J-feIj9rx-k",
       "date": "2026-10-31T11:39:18+00:00",
       "thumbnail": "https://i.ytimg.com/vi/J-feIj9rx-k/hqdefault.jpg",
-      "isShort": true
-    },
-    {
-      "id": "Jt3Xi74fPQk",
-      "title": "2026.11.03 4th Album『BE:4U』#BE_4U #BF_NOWUKNOW #BEFIRST #JUNON",
-      "link": "https://www.youtube.com/shorts/Jt3Xi74fPQk",
-      "date": "2026-10-31T11:35:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Jt3Xi74fPQk/hqdefault.jpg",
       "isShort": true
     }
   ]
